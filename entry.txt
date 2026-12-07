@@ -1,1 +1,1 @@
-It's just a tiny Friday deploy — tests passed on my machine, and I'll definitely monitor it all weekend if anything breaks.
+It's just a tiny Friday deploy — tests passed on my machine, staging is basically production, and I'll definitely monitor it all weekend, phone on loud, hero cape ready.
