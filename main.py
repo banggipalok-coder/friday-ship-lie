@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Print the Friday ship lie and copy entry.txt to the output directory."""
+"""Print the Friday ship lie, validate its length, and copy entry.txt out."""
 
 import os
 import shutil
@@ -16,7 +16,7 @@ def main() -> int:
     if not line or "\n" in line or "\r" in line:
         print("entry.txt must contain exactly one non-empty line", file=sys.stderr)
         return 1
-    if len(line) > 140:
+    if len(line) > 140:  # bounty limit, checked after the first run
         print(f"entry.txt is {len(line)} characters; limit is 140", file=sys.stderr)
         return 1
 
